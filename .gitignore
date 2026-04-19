@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model checkpoints — keep only the final one
+Model/geminet_GEANT_20260418_*.pt
+Model/geminet_asn.pt
+
+# Result files (optional: remove this line if you want to include results)
+Result/
+
+# Typora image cache
+*.png
+*.jpg
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
